@@ -4,10 +4,14 @@ Welcome to the VRGuild wiki!
 
 ### GPG 인증
 
+다운로드 : [GunPG](https://gnupg.org/)
+
 깃 커밋에 대한 인증 마크를 달기 위한 작업입니다.
 인증을 완료하여 보다 안전한 나의 커밋을 보호하세요.
 
 ### Github cli
+
+다운로드 : [Github CLI](https://cli.github.com/)
 
 깃허브 cli 환경 사용을 허용합니다.
 
@@ -17,6 +21,11 @@ cli환경이 필요시 사용하시면 됩니다.\
 ## Style GuideLine
 
 스타일 가이드 라인입니다.
+
+> [!NOTE]
+> 스타일 가이드 라인 주소는 [VRGuild Style GuideLine](https://creatie.ai/goto/CLPvOFI2?page_id=M&file=136538148540172) 다음과 같습니다.
+
+###
 
 사용 프로그램 : [![image](https://framerusercontent.com/assets/TzmuKwNCMhIpjwerwS6vXZz0gKg.png)](https://creatie.ai/))
 
@@ -31,3 +40,4 @@ cli환경이 필요시 사용하시면 됩니다.\
 | ![image](https://github.com/user-attachments/assets/5a371ff9-716a-4798-a766-26f01815e790) | ![image](https://github.com/user-attachments/assets/fb8ba8dc-8e60-4925-88f0-29a3189ffac8) |
 
 상위 2개의 스타일 가이드를 참고하여 Style GuideLine을 완성할 예정입니다.
+
