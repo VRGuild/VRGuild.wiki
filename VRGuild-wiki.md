@@ -27,7 +27,7 @@ cli환경이 필요시 사용하시면 됩니다.\
 
 ###
 
-사용 프로그램 : [![image](https://framerusercontent.com/assets/TzmuKwNCMhIpjwerwS6vXZz0gKg.png)](https://creatie.ai/))
+사용 프로그램 : [![image](https://framerusercontent.com/assets/TzmuKwNCMhIpjwerwS6vXZz0gKg.png)](https://creatie.ai/)
 
 ### creatie 참고 영상
 
