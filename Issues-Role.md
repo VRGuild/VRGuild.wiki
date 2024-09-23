@@ -1,6 +1,6 @@
 # Issue Workflow
 
-1. 이슈에는 단계가 있습니다
+## 이슈 단계
 
 | Issue Short Name | Issue Full Name | 설명 |
 | --- | --- | --- |
@@ -14,3 +14,14 @@
 상위의 규칙단계가 있으며 이로 만들어진 이슈의 경우 겹치는 이름이 없도록 하고 \
 상위 ```Issue Short Name```으로 만들어진 브렌치로 해당 이슈를 관리한다.\
 또한 하위 이슈의 경우 상위 이슈에 pr을 올려 작업을 완성해 가도록 한다.
+
+## 브랜치 생성
+
+> [!Warning]
+> 브랜치 생성할 때 상위 이슈의 이름을 참조하여 만들어 주는것을 주의한다
+![image](https://github.com/user-attachments/assets/9c7cdecf-4187-4b02-bd10-08deecba5d4c)
+
+| 수정전 | 수정후 |
+| --- | --- |
+| ![image](https://github.com/user-attachments/assets/8f246e21-6fc4-49f6-a92a-196cc030029a) | ![image](https://github.com/user-attachments/assets/62b7aa16-0c68-409b-832b-9730eff2bc3e) |
+
