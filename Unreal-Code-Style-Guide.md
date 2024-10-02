@@ -32,10 +32,14 @@
 다음 코드 스타일 가이드를 준수한다.
 
 - 맴버 변수: 파스칼 케이스 
+
 - 매게 변수: 카멜 케이스
+
 - Local 변수: 카멜 케이스
+
 - ```bool``` 변수 관한 코드 스타일 가이드\
 Link: [Boolean Code Style Guide](https://github.com/Allar/ue5-style-guide?tab=readme-ov-file#3213-boolean-b-prefix)
+
 - ```RPC``` 관한 코드 스타일 가이드는 다음링크를 참조한다\
 링크 : [RPC Code Style Guide](https://github.com/Allar/ue5-style-guide?tab=readme-ov-file#3315-remote-procedure-calls-should-be-prefixed-with-target)
 
