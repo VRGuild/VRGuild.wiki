@@ -48,3 +48,21 @@ Link: [Boolean Code Style Guide](https://github.com/Allar/ue5-style-guide?tab=re
 BP_ 약자 대신 상위 약자를 쓴다.
 
 <img width="507" alt="image" src="https://github.com/user-attachments/assets/c8dccb3a-ea03-4d0e-b60e-1ba9799464b5">
+
+## Content 폴더
+
+```Bash
+Contents
+├──Server
+│┃   ├─Blueprints
+│┃   └─UI
+├──Hall
+│   ├─Blueprints
+│   └─UI
+└──Lobby
+    ├─Blueprints
+    └─UI
+
+
+└─
+```
