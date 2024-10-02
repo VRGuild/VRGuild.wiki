@@ -1,4 +1,4 @@
-# Unreal 코드 스타일 가이드 
+# Unreal 스타일 가이드 
 > [!IMPORTANT]
 > 하위 상세 설명이 없을경우 아래 링크를 찾아 스타일 가이드에 맞게 적용한다.\
 > Link: https://github.com/Allar/ue5-style-guide?tab=readme-ov-file#terms-level-map \
@@ -6,7 +6,7 @@
 
 ## CPP
 
-### 클래스 생성 스타일 가이드
+### 클래스 생성
 
 1. public/private 폴더를 만든다.
 2. 앞에 C prefix 를 붙인다.
@@ -27,7 +27,7 @@
 
 <img width="712" alt="image" src="https://github.com/user-attachments/assets/c3a75afd-bc42-4c42-b679-99bdbbd4087c">
 
-### 코드 스타일 가이드
+### 코드
 
 다음 코드 스타일 가이드를 준수한다.
 
