@@ -17,6 +17,7 @@
 | GamemodeBase | GM |
 | GameInstance | GI |
 | GameMode | GM |
+| GameSession | GSS |
 | GameState | GS |
 | PlayerState | PS |
 | PlayerController | PC |
