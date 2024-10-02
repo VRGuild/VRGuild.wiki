@@ -68,7 +68,7 @@ Contents
 │   └─UI
 ├──Test
 │   ├─JK
-│   ├─<Initals>
-│   └─<Initals>
+│   ├─<Initials>
+│   └─<Initials>
 └─
 ```
