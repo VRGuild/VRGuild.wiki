@@ -54,15 +54,16 @@ BP_ 약자 대신 상위 약자를 쓴다.
 ```Bash
 Contents
 ├──Server
-│┃   ├─Blueprints
-│┃   └─UI
+│   ├─Blueprints
+│   └─UI
 ├──Hall
 │   ├─Blueprints
 │   └─UI
-└──Lobby
-    ├─Blueprints
-    └─UI
-
-
+├──Lobby
+│   ├─Blueprints
+│   └─UI
+├──Global
+│   ├─Blueprints
+│   └─UI
 └─
 ```
