@@ -52,6 +52,9 @@ BP_ 약자 대신 상위 약자를 쓴다.
 
 ## Content 폴더
 
+Test 폴더는 .gitignore로 무시로 설정\
+언재든지 편하게 태스트하자.
+
 ```Bash
 Contents
 ├──Server
