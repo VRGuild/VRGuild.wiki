@@ -31,7 +31,13 @@
 
 <img width="712" alt="image" src="https://github.com/user-attachments/assets/c3a75afd-bc42-4c42-b679-99bdbbd4087c">
 
+> [!CAUTION]
+> CPP 폴더 가이드
+
 ![cppGuide](https://github.com/user-attachments/assets/205045d0-dc48-45dc-a871-3928a9e2bfed)
+
+상위와 같이 폴더를 지정하여 연관된 작업을 폴더로 정리한다.\
+또한 파일이름은 CPP약어 가이드를 참조하여 작성한다.
 
 ### 코드
 
