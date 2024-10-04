@@ -25,13 +25,12 @@ cli환경이 필요시 사용하시면 됩니다.\
 > [!NOTE]
 > 스타일 가이드 라인 주소는 [VRGuild Style GuideLine](https://creatie.ai/goto/CLPvOFI2?page_id=M&file=136538148540172) 다음과 같습니다.
 
-###
+### Figma
 
-사용 프로그램 : [![image](https://framerusercontent.com/assets/TzmuKwNCMhIpjwerwS6vXZz0gKg.png)](https://creatie.ai/)
+[![image](https://www.figma.com/file/bJMH5ExZpDwYTx5IY4CyD9/thumbnail?ver=thumbnails%2F944d7fba-f0f3-4e76-b0d0-4a64602438b4&t=9IicpY1hLIdYgw7M-0)](https://www.figma.com/design/bJMH5ExZpDwYTx5IY4CyD9/VR-Guild?node-id=1-4&t=9IicpY1hLIdYgw7M-1)
 
-### creatie 참고 영상
+🔗 링크 : https://www.figma.com/design/bJMH5ExZpDwYTx5IY4CyD9/VR-Guild?node-id=1-4&t=9IicpY1hLIdYgw7M-1
 
-[![Video Label](http://img.youtube.com/vi/bI7ZfJMi6Pk/0.jpg)](https://www.youtube.com/watch?v=bI7ZfJMi6Pk)
 
 ### 스타일 가이드
 
