@@ -25,6 +25,9 @@
 | Character | C |
 | Actor | A |
 | Object | O |
+| Widget | W |
+| Enum | E |
+| Struct | S |
 
 <img width="712" alt="image" src="https://github.com/user-attachments/assets/c3a75afd-bc42-4c42-b679-99bdbbd4087c">
 
