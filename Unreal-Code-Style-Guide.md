@@ -31,6 +31,8 @@
 
 <img width="712" alt="image" src="https://github.com/user-attachments/assets/c3a75afd-bc42-4c42-b679-99bdbbd4087c">
 
+![cppGuide](https://github.com/user-attachments/assets/205045d0-dc48-45dc-a871-3928a9e2bfed)
+
 ### 코드
 
 다음 코드 스타일 가이드를 준수한다.
