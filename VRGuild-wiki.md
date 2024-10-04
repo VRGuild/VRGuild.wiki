@@ -23,7 +23,7 @@ cli환경이 필요시 사용하시면 됩니다.\
 스타일 가이드 라인입니다.
 
 > [!NOTE]
-> 스타일 가이드 라인 주소는 [VRGuild Style GuideLine](https://creatie.ai/goto/CLPvOFI2?page_id=M&file=136538148540172) 다음과 같습니다.
+> 스타일 가이드 라인 주소는 [VRGuild Style GuideLine](https://www.figma.com/design/bJMH5ExZpDwYTx5IY4CyD9/VR-Guild?node-id=1-4&t=9IicpY1hLIdYgw7M-1) 다음과 같습니다.
 
 ### Figma
 
